@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { body { @apply bg-mist text-tea-900 font-sans antialiased; } }
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-lg bg-tea-700 px-4 py-2 text-sm font-semibold text-white hover:bg-tea-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surma disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-lg border border-tea-100 bg-white px-4 py-2 text-sm font-semibold text-tea-900 hover:bg-tea-50; }
+  .input { @apply w-full rounded-lg border border-tea-100 bg-white px-3 py-2 text-sm focus:border-surma focus:outline-none focus:ring-2 focus:ring-surma/30; }
+  .label { @apply mb-1 block text-sm font-semibold; }
+}
